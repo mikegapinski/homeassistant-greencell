@@ -1,9 +1,4 @@
 {
-  "name": "homeassistant-greencell",
-  "domains": ["hub"],
-  "content_in_root": false,
-  "country": "PL",
-  "render_readme": true,
-  "documentation": "https://github.com/mikegapinski/homeassistant-greencell/blob/main/README.md",
-  "issue_tracker": "https://github.com/mikegapinski/homeassistant-greencell/issues"
+  "name": "Greencell",
+  "render-readme": true
 }
